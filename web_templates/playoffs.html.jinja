@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playoffs Cervellos</title>
+  <!-- CSS -->
+  <link rel="stylesheet" href="./static/header.css">
+  <link rel="stylesheet" href="./static/playoffs.css">
+  <link rel="stylesheet" href="./static/finalpoint-theme.css">
+</head>
+<body>
+
+    <nav class="main-navbar" aria-label="Navegación principal">
+        <div class="navbar-container">
+            <a href="./index.html" class="brand">Final<span>Point</span></a>
+            <ul class="nav-menu">
+                <li><a href="./index.html" class="nav-link">Inicio</a></li>
+                <li><a href="./index.html" class="nav-link" aria-current="page">Torneos</a></li>
+                <li><a href="./ranking.html" class="nav-link">Ranking</a></li>
+                <li><a href="./galeria.html" class="nav-link">Galería</a></li>
+                <li><a href="./contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Logo -->
+    <div align="center">
+        <img src="./static/img/logoescudo.png" height="150" alt="Escudo del Club Tennis Cervelló">
+    </div>
+  
+    <!-- Botones de Navegación -->
+    <div class="category-buttons">
+            <a href="./index.html" class="btn">Torneos</a>
+    </div>
+  
+  <!-- Títulos -->
+  <h1 class="text-center">PLAYOFFS</h1>
+  <h2 class="text-center">5ª LLIGA SOCIAL MIXTA</h2>
+  
+  <div class="header-content">
+      <div class="header-image">
+          <img src="./static/img/social26.png" alt="Tornejo Logo" class="header-logo">
+      </div>
+  </div>
+        
+  {% for playoff in playoffs %}
+  <div id="{{playoff.name}}" class="container">
+  <h2 class="division-header">{{playoff.name}}</h2>
+  {{playoff.tabla}}
+  </div>
+  {% endfor %}
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <title>Tornejos Cervellos</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="./static/header.css">
+    <link rel="stylesheet" href="./static/classification.css">
+    <link rel="stylesheet" href="./static/matches.css">
+    <link rel="stylesheet" href="./static/finalpoint-theme.css">
+</head>
+<body>
+    <nav class="main-navbar" aria-label="Navegación principal">
+        <div class="navbar-container">
+            <a href="./index.html" class="brand">Final<span>Point</span></a>
+            <ul class="nav-menu">
+                <li><a href="./index.html" class="nav-link">Inicio</a></li>
+                <li><a href="./index.html" class="nav-link" aria-current="page">Torneos</a></li>
+                <li><a href="./ranking.html" class="nav-link">Ranking</a></li>
+                <li><a href="./galeria.html" class="nav-link">Galería</a></li>
+                <li><a href="./contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="container">
+
+        <!-- Logo -->
+        <div align="center">
+            <img src="./static/img/logoescudo.png" height="150" alt="Escudo del Club Tennis Cervelló">
+        </div>
+
+        <!-- Botones de Navegación -->
+        <div class="category-buttons">
+                <a href="./index.html" class="btn">Torneos</a>
+        </div>
+
+        <!-- Títulos -->
+        <h1 class="text-center">TORNEJOS</h1>
+        <h2 class="text-center">5ª LLIGA SOCIAL MIXTA</h2>
+
+        <div class="header-content">
+            <div class="header-image">
+                <img src="./static/img/social26.png" alt="Tornejo Logo" class="header-logo">
+            </div>
+        </div>
+
+        <!-- Clasificaciones y Cuadros -->
+        {% for nombre, tabla in tablas.items() %}
+            <section id="{{ nombre }}" class="classification">
+                <h2 class="division-header">{{ nombre.replace('_', ' ').capitalize() }}</h2>
+
+                <!-- Botón para enlazar al calendario -->
+                <div class="calendar-button-container">
+                    <a href="#calendarios-{{ nombre }}" class="btn-calendar">Ver Calendario</a>
+                </div>
+                
+                <div>{{ tabla|safe }}</div>
+
+                <!-- Leyenda -->
+                <div class="legend">
+                    
+                    <ul>
+                        <li><strong>PJ:</strong> Partidos Jugados</li>
+                        <li><strong>PG:</strong> Partidos Ganados</li>
+                        <li><strong>PP:</strong> Partidos Perdidos</li>
+                        <li><strong>SG:</strong> Sets Ganados</li>
+                        <li><strong>SP:</strong> Sets Perdidos</li>
+                        <li><strong>JG:</strong> Juegos Ganados</li>
+                        <li><strong>JP:</strong> Juegos Perdidos</li>
+                        <li><strong>DJ:</strong> Diferencia de Juegos</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Cuadro de Enfrentamientos -->
+          
+        <section class="matches">
+                <div>{{ cuadros[nombre]|safe }}</div>
+            </section>
+        {% endfor %}
+
+        <!-- Separador -->
+        <hr class="separator">
+
+        <!-- Calendarios al final -->
+        <section id="calendarios">
+            {% for nombre, calendario in calendarios.items() %}
+                <div id="calendarios-{{ nombre }}" class="calendar-section centered-category">
+                    <h3 class="calendar-header">{{ nombre.replace('_', ' ').capitalize() }}</h3>
+                    <div>{{ calendario|safe }}</div>
+                </div>
+            {% endfor %}
+        </section>
+    </div>
+    <!-- Botón Ir al Inicio -->
+<a href="#top" class="back-to-top" title="Ir al inicio">⬆️</a>
+
+</body>
+</html>
+
+
+
+
+
+
+
+

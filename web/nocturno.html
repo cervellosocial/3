@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12 Horas Nocturnas - Final Point</title>
+    <style>
+        /* --- ESTILOS BASE UNIFICADOS (FINAL POINT) --- */
+        #final-point-experiment {
+            font-family: 'Segoe UI', Arial, sans-serif !important;
+            background-color: #f8f9fa !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            min-height: 100vh;
+            color: #475569 !important;
+            line-height: 1.6 !important;
+        }
+
+        /* --- BARRA DE NAVEGACIÓN PRINCIPAL --- */
+        #final-point-experiment .main-navbar {
+            background-color: #ffffff !important;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05) !important;
+            position: sticky !important;
+            top: 0 !important;
+            z-index: 1000 !important;
+            padding: 15px 20px !important;
+        }
+
+        #final-point-experiment .navbar-container {
+            max-width: 1100px !important;
+            margin: 0 auto !important;
+            display: flex !important;
+            justify-content: space-between !important;
+            align-items: center !important;
+        }
+
+        #final-point-experiment .brand {
+            color: #0f2439 !important;
+            font-size: 22px !important;
+            font-weight: 800 !important;
+            text-decoration: none !important;
+            text-transform: uppercase !important;
+            letter-spacing: 1px !important;
+        }
+
+        #final-point-experiment .brand span {
+            color: #a4b300 !important; /* Verde tenis original */
+        }
+
+        #final-point-experiment .nav-menu {
+            list-style: none !important;
+            display: flex !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            gap: 20px !important;
+        }
+
+        #final-point-experiment .nav-link {
+            color: #475569 !important;
+            text-decoration: none !important;
+            font-weight: 600 !important;
+            font-size: 14px !important;
+            transition: color 0.2s ease !important;
+            text-transform: capitalize !important;
+        }
+
+        #final-point-experiment .nav-link:hover {
+            color: #a4b300 !important;
+        }
+
+        /* --- HERO BANNER --- */
+        #final-point-experiment .hero-banner {
+            background-color: #0e2234 !important;
+            padding: 40px 20px !important;
+            text-align: center !important;
+            border-bottom: 4px solid #a4b300 !important;
+        }
+
+        #final-point-experiment .hero-banner h1 {
+            color: #ffffff !important;
+            font-size: 2.2rem !important;
+            text-transform: uppercase !important;
+            letter-spacing: 1px !important;
+            margin-bottom: 5px !important;
+            font-weight: 800 !important;
+        }
+
+        #final-point-experiment .hero-banner h1 span {
+            color: #a4b300 !important;
+        }
+
+        #final-point-experiment .hero-banner p {
+            color: #94a3b8 !important;
+            font-size: 1.1rem !important;
+            margin: 0 !important;
+        }
+
+        /* --- SUBMENÚ DE REGLAS (DEBAJO DEL HERO) --- */
+        #final-point-experiment .rules-nav {
+            background-color: #ffffff !important;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03) !important;
+            padding: 12px 10px !important;
+            display: flex !important;
+            justify-content: center !important;
+            flex-wrap: wrap !important;
+            gap: 8px !important;
+            border-bottom: 1px solid #e2e8f0 !important;
+            position: sticky !important;
+            top: 67px !important; /* Se posiciona justo debajo de la navbar principal */
+            z-index: 999 !important;
+        }
+
+        #final-point-experiment .rules-nav a {
+            color: #475569 !important;
+            text-decoration: none !important;
+            font-size: 0.85rem !important;
+            font-weight: 600 !important;
+            padding: 6px 14px !important;
+            border-radius: 20px !important;
+            background-color: #f1f5f9 !important;
+            transition: all 0.2s ease !important;
+            border: 1px solid #e2e8f0 !important;
+        }
+
+        #final-point-experiment .rules-nav a:hover {
+            background-color: #a4b300 !important;
+            color: #0f2439 !important;
+            border-color: #a4b300 !important;
+        }
+
+        /* --- CONTENEDOR Y REJILLA --- */
+        #final-point-experiment .container {
+            max-width: 1000px !important;
+            margin: 40px auto !important;
+            padding: 0 20px !important;
+        }
+
+        #final-point-experiment .grid {
+            display: grid !important;
+            grid-template-columns: 1fr !important;
+            gap: 30px !important;
+        }
+
+        @media (min-width: 768px) {
+            #final-point-experiment .grid {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+            #final-point-experiment .full-width {
+                grid-column: span 2 !important;
+            }
+        }
+
+        /* --- SECCIONES / TARJETAS DE CONTENIDO --- */
+        #final-point-experiment section.content-card {
+            background-color: #ffffff !important;
+            padding: 30px !important;
+            border-radius: 14px !important;
+            box-shadow: 0 10px 25px rgba(15, 36, 57, 0.05) !important;
+            border: 1px solid rgba(15, 36, 57, 0.05) !important;
+            border-left: 4px solid #a4b300 !important; /* Detalle verde tenis lateral */
+            scroll-margin-top: 130px !important; /* Margen para que no tape el submenú fijo */
+        }
+
+        #final-point-experiment section.content-card h2 {
+            margin-top: 0 !important;
+            color: #0f2439 !important;
+            font-size: 18px !important;
+            font-weight: 700 !important;
+            text-transform: uppercase !important;
+            letter-spacing: 0.5px !important;
+            border-bottom: 2px solid #f1f5f9 !important;
+            padding-bottom: 10px !important;
+            margin-bottom: 20px !important;
+            display: flex !important;
+            align-items: center !important;
+            gap: 8px !important;
+        }
+
+        #final-point-experiment section.content-card h2 span {
+            color: #a4b300 !important;
+        }
+
+        /* --- LISTAS --- */
+        #final-point-experiment .content-card ul {
+            list-style: none !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        #final-point-experiment .content-card li {
+            margin-bottom: 14px !important;
+            position: relative !important;
+            padding-left: 22px !important;
+            color: #475569 !important;
+            font-size: 14.5px !important;
+        }
+
+        #final-point-experiment .content-card li::before {
+            content: "•" !important;
+            color: #a4b300 !important;
+            font-weight: bold !important;
+            font-size: 1.4rem !important;
+            position: absolute !important;
+            left: 0 !important;
+            top: -3px !important;
+        }
+
+        #final-point-experiment .nested-list {
+            margin-top: 10px !important;
+            margin-left: 15px !important;
+        }
+
+        #final-point-experiment .nested-list li::before {
+            content: "-" !important;
+            font-size: 1.1rem !important;
+            top: -1px !important;
+        }
+
+        /* --- BLOQUES DE NOTAS E INFORMACIÓN --- */
+        #final-point-experiment .important-note {
+            background-color: #f8fafc !important;
+            border: 1px solid #e2e8f0 !important;
+            padding: 20px !important;
+            border-radius: 10px !important;
+            margin: 20px 0 !important;
+            font-size: 14px !important;
+        }
+
+        #final-point-experiment .teams-box {
+            display: grid !important;
+            grid-template-columns: 1fr !important;
+            gap: 12px !important;
+            margin-top: 15px !important;
+        }
+
+        @media (min-width: 576px) {
+            #final-point-experiment .teams-box {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+        }
+
+        #final-point-experiment .team-badge {
+            padding: 12px !important;
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            font-size: 13.5px !important;
+            border-left: 5px solid transparent !important;
+            background-color: #ffffff !important;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02) !important;
+        }
+
+        #final-point-experiment .team-badge ul { margin-top: 5px !important; }
+        #final-point-experiment .team-badge li { margin-bottom: 4px !important; font-size: 13px !important; padding-left: 15px !important;}
+        #final-point-experiment .team-badge li::before { color: inherit !important; font-size: 1.1rem !important; }
+
+        #final-point-experiment .team-yellow { border-left-color: #eab308 !important; background-color: #fef9c3 !important; color: #713f12 !important;}
+        #final-point-experiment .team-red { border-left-color: #ef4444 !important; background-color: #fee2e2 !important; color: #991b1b !important;}
+        #final-point-experiment .team-blue { border-left-color: #3b82f6 !important; background-color: #dbeafe !important; color: #1e40af !important;}
+        #final-point-experiment .team-green { border-left-color: #22c55e !important; background-color: #dcfce7 !important; color: #166534 !important;}
+
+        /* --- PRECIOS --- */
+        #final-point-experiment .price-box {
+            display: flex !important;
+            justify-content: space-around !important;
+            align-items: center !important;
+            background-color: #0e2234 !important;
+            padding: 25px !important;
+            border-radius: 12px !important;
+            margin-top: 15px !important;
+        }
+
+        #final-point-experiment .price-item {
+            text-align: center !important;
+        }
+
+        #final-point-experiment .price-item .label {
+            font-size: 12px !important;
+            color: #94a3b8 !important;
+            text-transform: uppercase !important;
+            font-weight: 700 !important;
+            letter-spacing: 1px !important;
+        }
+
+        #final-point-experiment .price-item .val {
+            font-size: 1.8rem !important;
+            font-weight: 800 !important;
+            color: #a4b300 !important;
+        }
+
+        /* --- FOOTER --- */
+        #final-point-experiment footer {
+            text-align: center !important;
+            padding: 30px !important;
+            color: #64748b !important;
+            font-size: 13px !important;
+            border-top: 1px solid #e2e8f0 !important;
+            background-color: #ffffff !important;
+            margin-top: 60px !important;
+        }
+
+        /* Responsive Navbar */
+        @media (max-width: 768px) {
+            #final-point-experiment .navbar-container {
+                flex-direction: column !important;
+                gap: 12px !important;
+            }
+            #final-point-experiment .nav-menu {
+                flex-wrap: wrap !important;
+                justify-content: center !important;
+                gap: 12px 15px !important;
+            }
+            #final-point-experiment .rules-nav {
+                top: 104px !important;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="static/finalpoint-theme.css?v=2026-27">
+    <link rel="stylesheet" href="static/premium.css?v=20261128">
+</head>
+<body>
+
+    <div id="final-point-experiment">
+
+        <!-- Barra de Navegación Principal Unificada -->
+        <nav class="main-navbar" aria-label="Navegaci&#243;n principal">
+            <div class="navbar-container">
+                <a href="index.html" class="brand">Final<span>Point</span></a>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="index.html#temporada-actual" class="nav-link">Torneos</a></li>
+                    <li><a href="ranking.html" class="nav-link">Ranking</a></li>
+                    <li><a href="galeria.html" class="nav-link">Galer&#237;a</a></li>
+                    <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Banner Principal del Torneo -->
+        <header class="hero-banner">
+            <h1>Torneo 12 Horas <span>Nocturnas</span> 2026</h1>
+            <p>Club de Tenis Cervelló</p>
+        </header>
+
+        <!-- Submenú de Navegación Interna de Reglas (Debajo del Hero) -->
+        <nav class="rules-nav">
+            <a href="#sistema">1. Equipos</a>
+            <a href="#general">2. Info General</a>
+            <a href="#formato">3. Formato</a>
+            <a href="#clasificacion">4. Clasificación</a>
+            <a href="#puntualidad">5. Puntualidad</a>
+            <a href="#pistas">6. Pistas y Arbitraje</a>
+            <a href="#camisetas">7. Camisetas</a>
+            <a href="#descanso">8. Descanso</a>
+            <a href="#precios">9. Precios</a>
+        </nav>
+
+        <!-- Contenedor Principal de Reglas -->
+        <div class="container">
+            <div class="grid">
+
+                <!-- 1. SISTEMA DE EQUIPOS -->
+                <section id="sistema" class="content-card full-width">
+                    <h2><span>01.</span> Sistema de Equipos</h2>
+                    <ul>
+                        <li>El torneo se disputará por equipos, identificados cada uno por un color.</li>
+                        
+                        <!-- Caja Estilizada de Equipos -->
+                        <div class="important-note" style="margin-bottom: 20px;">
+                            <strong style="color: #0f2439; display: block; margin-bottom: 10px;">📋 Equipos participantes:</strong>
+                            <div class="teams-box">
+                                <div class="team-badge team-yellow">
+                                    🟡 Amarillo
+                                    <ul>
+                                        <li>1. Santi</li><li>2. Cristina Fernandez</li><li>3. Alex</li><li>4. Ana</li><li>5. Cristina Ger</li>
+                                    </ul>
+                                </div>
+                                <div class="team-badge team-red">
+                                    🔴 Rojo
+                                    <ul>
+                                        <li>1. Dani Álvarez</li><li>2. Manel</li><li>3. Marc</li><li>4. Adrián</li><li>5. Adriana</li>
+                                    </ul>
+                                </div>
+                                <div class="team-badge team-blue">
+                                    🔵 Azul
+                                    <ul>
+                                        <li>1. Esther</li><li>2. Jose Antonio</li><li>3. Sole</li><li>4. Axel</li><li>5. Montse</li>
+                                    </ul>
+                                </div>
+                                <div class="team-badge team-green">
+                                    🟢 Verde
+                                    <ul>
+                                        <li>1. Javier</li><li>2. Oscar</li><li>3. Dani Cejas</li><li>4. Pol</li><li>5. Natalia</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <li>Cada participante formará parte de un equipo y contribuirá con los juegos que consiga ganar tanto en sus partidos individuales como de dobles.</li>
+                        <li>Aunque los partidos se jueguen de forma individual o por parejas, el objetivo final es sumar el mayor número posible de juegos para tu equipo.</li>
+                        <li>Todos los juegos obtenidos durante la noche se acumularán en la clasificación general de cada color.</li>
+                        <li>El equipo que finalice el torneo con más juegos acumulados será proclamado <strong>CAMPEÓN de las 12 Horas Nocturnas</strong>.</li>
+                        <li>La composición de los equipos será confeccionada por la organización, intentando equilibrar el nivel general de los grupos.</li>
+                        <li>Antes del inicio del torneo se entregará a cada participante una camiseta del color de su equipo para facilitar la identificación y fomentar el espíritu de grupo.</li>
+                    </ul>
+                </section>
+
+                <!-- 2. INFORMACIÓN GENERAL -->
+                <section id="general" class="content-card">
+                    <h2><span>02.</span> Información General</h2>
+                    <ul>
+                        <li>Cada jugador/a disputará 3 partidos individuales y 2 partidos de dobles, como mínimo.</li>
+                        <li>Es imprescindible revisar el cuadro de horarios y cruces antes del torneo.</li>
+                        <li>Aunque algún participante tenga partidos consecutivos, la duración reducida de los encuentros permitirá mantener el ritmo de competición.</li>
+                    </ul>
+                    <div class="important-note" style="margin-bottom: 0;">
+                        La organización podrá modificar cualquiera de los aspectos de esta normativa en función del número de inscritos para garantizar el mejor funcionamiento del torneo.
+                    </div>
+                </section>
+
+                <!-- 3. FORMATO DE COMPETICIÓN -->
+                <section id="formato" class="content-card">
+                    <h2><span>03.</span> Formato de Competición</h2>
+                    <ul>
+                        <li>Todos los partidos tendrán una duración máxima de <strong>35 minutos</strong>.</li>
+                        <li>Se jugará por sistema de juegos acumulados.</li>
+                        <li>Se aplicará la norma de <strong>punto de oro</strong> en todos los juegos que lleguen a 40 iguales.</li>
+                        <li>Una vez finalizado el tiempo de juego, se dará por terminado el partido inmediatamente.</li>
+                        <li>Si al finalizar el tiempo el marcador está empatado, se tendrá en cuenta únicamente el total de juegos completos finalizados. No habrá juego de desempate adicional.</li>
+                    </ul>
+                </section>
+
+                <!-- 4. CLASIFICACIÓN -->
+                <section id="clasificacion" class="content-card">
+                    <h2><span>04.</span> Clasificación y Desempates</h2>
+                    <ul>
+                        <li>Todos los juegos obtenidos se sumarán a la clasificación general de su color.</li>
+                        <li>El equipo campeón será aquel que consiga el mayor número de juegos acumulados.</li>
+                        <li>En caso de empate final, los criterios serán:
+                            <ul class="nested-list">
+                                <li>Diferencia total de juegos.</li>
+                                <li>Mayor número de partidos ganados.</li>
+                                <li>Sorteo, si fuese necesario.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- 5. PUNTUALIDAD -->
+                <section id="puntualidad" class="content-card">
+                    <h2><span>05.</span> Puntualidad y Penalizaciones</h2>
+                    <ul>
+                        <li>Todos los jugadores deberán estar preparados en su pista a la hora exacta.</li>
+                        <li>Se recomienda llegar al club con suficiente antelación.</li>
+                        <li>Los retrasos serán penalizados con <strong>1 juego por cada 5 minutos</strong> de demora.</li>
+                        <li>Si el retraso supera los 15 minutos, se podrá dar el partido por perdido (otorgando 6 juegos al rival). Si se avisa con antelación, se intentará sustituir por un jugador del mismo grupo y nivel inferior.</li>
+                    </ul>
+                </section>
+
+                <!-- 6 y 7. PISTAS Y ARBITRAJE -->
+                <section id="pistas" class="content-card">
+                    <h2><span>06.</span> Pistas y Arbitraje</h2>
+                    <ul>
+                        <li>Entre partidos habrá un margen de <strong>5 minutos</strong> para cambios de pista. Se ruega rapidez al abandonar la pista.</li>
+                        <li>Los propios jugadores serán responsables de arbitrar sus partidos de forma honesta y deportiva.</li>
+                        <li>La organización ayudará especialmente a los jugadores más pequeños. Cuando no sea posible, se solicitará la colaboración de dos padres/madres (uno por cada parte).</li>
+                        <li>Ante cualquier desacuerdo, la decisión final corresponderá a la organización.</li>
+                    </ul>
+                </section>
+
+                <!-- 8. CAMISETAS DE EQUIPO -->
+                <section id="camisetas" class="content-card">
+                    <h2><span>07.</span> Camisetas de Equipo</h2>
+                    <ul>
+                        <li>El club entregará una camiseta identificativa del color de cada equipo antes de empezar.</li>
+                        <li>Se recomienda traer una <strong>segunda camiseta personal</strong> del mismo color o similar.</li>
+                        <li>Los participantes que lleguen primero tendrán mayor disponibilidad de tallas.</li>
+                        <li>A quienes avisen que llegan tarde, se les reservará una camiseta según talla estimada.</li>
+                    </ul>
+                </section>
+
+                <!-- 9. DESCANSO Y ZONA FAMILIAR -->
+                <section id="descanso" class="content-card">
+                    <h2><span>08.</span> Descanso y Zona Familiar</h2>
+                    <ul>
+                        <li>La actividad se desarrollará durante toda la noche.</li>
+                        <li>Los más pequeños podrán descansar en la <strong>zona habilitada junto a la pista 3</strong>.</li>
+                        <li><strong>Se permite montar tiendas de campaña</strong> para facilitar el descanso entre partidos.</li>
+                        <li>Los menores permanecerán bajo la responsabilidad de sus padres o tutores durante todo el evento.</li>
+                    </ul>
+                </section>
+
+                <!-- 10. PRECIOS -->
+                <section id="precios" class="content-card full-width">
+                    <h2><span>09.</span> Precios de Inscripción</h2>
+                    <div class="price-box">
+                        <div class="price-item">
+                            <div class="label">Socios</div>
+                            <div class="val">GRATIS</div>
+                        </div>
+                        <div class="price-item">
+                            <div class="label">No Socios</div>
+                            <div class="val">15 €</div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+        <!-- Footer Unificado -->
+        <footer>
+            <p>&copy; 2026 Torneo de Tenis 12 Horas Nocturnas - Final Point. ¡Disfruta del tenis bajo las estrellas!</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+
+```
