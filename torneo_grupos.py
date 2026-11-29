@@ -155,7 +155,14 @@ def generar_cuadro_enfrentamientos(df_partidos):
     # Renderizar la tabla con atributos CSS y permitir HTML en celdas
     return cuadro.style.set_table_attributes('class="table matches"').set_td_classes(
         pd.DataFrame(
-            data=np.where(cuadro.index.values[:, None] == cuadro.columns.values[None, :], "diagonal", ""),
+            data=np.where(
+                np.equal.outer(
+                    cuadro.index.to_numpy(dtype=object),
+                    cuadro.columns.to_numpy(dtype=object),
+                ),
+                "diagonal",
+                "",
+            ),
             index=cuadro.index,
             columns=cuadro.columns,
         )
@@ -195,7 +202,12 @@ def generar_web(pagina, datos_json, template ='web_templates/torneos_grupos.html
     loader = jj.FileSystemLoader('.')
     env = jj.Environment(loader=loader)
     template = env.get_template(template)
-    web = template.render(tablas=tablas, cuadros=cuadros, calendarios=calendarios).encode('utf-8')
+    web = template.render(
+        tablas=tablas,
+        cuadros=cuadros,
+        calendarios=calendarios,
+        pagina=pagina,
+    ).encode('utf-8')
     with open('web/'+pagina, 'wb') as f:
         f.write(web)
     #print('[Debug] >>>Web:')

@@ -5,6 +5,14 @@ on:
     branches: [main]
     paths:
       - "web/**"
+      - "web_templates/**"
+      - "datos/temporada26_27/**"
+      - "generar_web.py"
+      - "torneo_clasico.py"
+      - "torneo_grupos.py"
+      - "playoffs.py"
+      - "round_robin.py"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
@@ -25,6 +33,14 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install page generator dependencies
+        run: python -m pip install pandas numpy jinja2
+      - name: Generate competition pages from JSON
+        run: python generar_web.py
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload website artifact

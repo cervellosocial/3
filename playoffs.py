@@ -83,7 +83,7 @@ def generar_web(pagina, datos_json, template = 'web_templates/playoffs.html.jinj
     loader = jj.FileSystemLoader('.')
     env = jj.Environment(loader=loader)
     template = env.get_template(template)
-    web = template.render(playoffs=playoffs).encode('utf-8')
+    web = template.render(playoffs=playoffs, pagina=pagina).encode('utf-8')
     with open('web/'+pagina, 'wb') as f:
         f.write(web)
     #print('[Debug] >>>Web Playoffs:')
