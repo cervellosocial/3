@@ -1,0 +1,124 @@
+{
+    "datos_partidos": [
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Alejo",
+            "visitante": "Esther",
+            "set_1": "",
+            "set_2": "",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Alejo",
+            "visitante": "Javier",
+            "set_1": "",
+            "set_2": "",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Alejo",
+            "visitante": "Jose Luis",
+            "set_1": "",
+            "set_2": "",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Alejo",
+            "visitante": "Sergi Déu",
+            "set_1": "",
+            "set_2": "",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Alejo",
+            "visitante": "Fran Morales",
+            "set_1": "",
+            "set_2": "",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Esther",
+            "visitante": "Javier",
+            "set_1": "3-6",
+            "set_2": "1-6",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Esther",
+            "visitante": "Jose Luis",
+            "set_1": "6-4",
+            "set_2": "6-1",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Esther",
+            "visitante": "Sergi Déu",
+            "set_1": "6-1",
+            "set_2": "6-2",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Esther",
+            "visitante": "Fran Morales",
+            "set_1": "7-6",
+            "set_2": "6-1",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Javier",
+            "visitante": "Jose Luis",
+            "set_1": "6-1",
+            "set_2": "6-0",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Javier",
+            "visitante": "Sergi Déu",
+            "set_1": "6-0",
+            "set_2": "6-0",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Javier",
+            "visitante": "Fran Morales",
+            "set_1": "",
+            "set_2": "",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Jose Luis",
+            "visitante": "Sergi Déu",
+            "set_1": "6-1",
+            "set_2": "7-6",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Jose Luis",
+            "visitante": "Fran Morales",
+            "set_1": "4-6",
+            "set_2": "6-2",
+            "tie": "7-10"
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Sergi Déu",
+            "visitante": "Fran Morales",
+            "set_1": "3-6",
+            "set_2": "1-6",
+            "tie": ""
+        }
+    ]
+}

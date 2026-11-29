@@ -1,0 +1,84 @@
+{
+    "datos_partidos": [
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Pol Cejas",
+            "visitante": "Marc",
+            "set_1": "3-6",
+            "set_2": "4-6",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Pol Cejas",
+            "visitante": "Guillermo",
+            "set_1": "1-6",
+            "set_2": "2-6",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Pol Cejas",
+            "visitante": "Jesus",
+            "set_1": "1-6",
+            "set_2": "2-6",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Pol Cejas",
+            "visitante": "Pol Gil",
+            "set_1": "0-6",
+            "set_2": "4-6",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Marc",
+            "visitante": "Guillermo",
+            "set_1": "6-3",
+            "set_2": "7-6",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Marc",
+            "visitante": "Jesus",
+            "set_1": "4-6",
+            "set_2": "6-3",
+            "tie": "8-10"
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Marc",
+            "visitante": "Pol Gil",
+            "set_1": "7-5",
+            "set_2": "4-6",
+            "tie": "10-5"
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Guillermo",
+            "visitante": "Jesus",
+            "set_1": "7-6",
+            "set_2": "3-6",
+            "tie": "10-2"
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Guillermo",
+            "visitante": "Pol Gil",
+            "set_1": "4-6",
+            "set_2": "4-6",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Jesus",
+            "visitante": "Pol Gil",
+            "set_1": "4-6",
+            "set_2": "6-2",
+            "tie": "4-10"
+        }
+    ]
+}

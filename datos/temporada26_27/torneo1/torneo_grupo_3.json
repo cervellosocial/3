@@ -1,0 +1,84 @@
+{
+    "datos_partidos": [
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Laura",
+            "visitante": "Roberto",
+            "set_1": "1-6",
+            "set_2": "1-6",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Laura",
+            "visitante": "Aurelio",
+            "set_1": "5-7",
+            "set_2": "3-6",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Laura",
+            "visitante": "Sole",
+            "set_1": "4-6",
+            "set_2": "2-6",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Laura",
+            "visitante": "Aldara (retirada)",
+            "set_1": "",
+            "set_2": "",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Roberto",
+            "visitante": "Aurelio",
+            "set_1": "",
+            "set_2": "",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Roberto",
+            "visitante": "Sole",
+            "set_1": "",
+            "set_2": "",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Roberto",
+            "visitante": "Aldara (retirada)",
+            "set_1": "",
+            "set_2": "",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Aurelio",
+            "visitante": "Sole",
+            "set_1": "6-1",
+            "set_2": "6-0",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Aurelio",
+            "visitante": "Aldara (retirada)",
+            "set_1": "",
+            "set_2": "",
+            "tie": ""
+        },
+        {
+            "fecha": "Del 23/09 a 23/11",
+            "local": "Sole",
+            "visitante": "Aldara (retirada)",
+            "set_1": "",
+            "set_2": "",
+            "tie": ""
+        }
+    ]
+}
