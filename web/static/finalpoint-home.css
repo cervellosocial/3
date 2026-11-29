@@ -46,3 +46,26 @@ a{color:inherit}.ticker{height:42px;overflow:hidden;background:var(--navy);borde
   right: auto;
   transform: translate(-50%, -50%);
 }
+
+.season-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(120px, 18vw, 220px);
+  align-items: center;
+  gap: clamp(18px, 3vw, 32px);
+}
+
+.season-thumbnail {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+@media (max-width: 560px) {
+  .season-panel {
+    grid-template-columns: minmax(0, 1fr) clamp(96px, 30vw, 130px);
+    gap: 12px;
+  }
+}
