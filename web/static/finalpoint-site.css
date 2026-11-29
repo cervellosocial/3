@@ -639,3 +639,58 @@ h2.text-center {
     transition: none;
   }
 }
+
+.classification table,
+.matches table {
+  border: 3px solid #171b1b !important;
+  border-collapse: collapse !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+  color: #242424 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+.classification table th,
+.matches table th {
+  border: 2px solid #111 !important;
+  background: #192020 !important;
+  color: #f0df9d !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-weight: 700 !important;
+}
+
+.classification table td,
+.matches table td {
+  border: 2px solid #202020 !important;
+  background-color: #fff !important;
+  color: #242424 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+.classification table tbody tr:nth-child(even) td,
+.matches table tbody tr:nth-child(even) td {
+  background-color: #e3e3e3 !important;
+}
+
+.classification table tbody tr:nth-child(n) td:first-child,
+.classification table tbody tr:nth-child(n) td:nth-child(3) {
+  background-color: #fcbc4b !important;
+  color: #1b201e !important;
+  font-weight: 700 !important;
+}
+
+.classification table tbody td:nth-child(2) {
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+.matches table td.diagonal {
+  background-color: #fcbc4b !important;
+  color: #1b201e !important;
+}
+
+.classification table tbody tr:hover td:not(:first-child):not(:nth-child(3)),
+.matches table tbody tr:hover td:not(.diagonal) {
+  background-color: #d3d3d3 !important;
+}
