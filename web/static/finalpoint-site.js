@@ -55,6 +55,24 @@
     banner.classList.add("fp-photo-banner");
   });
 
+  const tournamentHeader = document.querySelector(".header-content");
+  const tournamentBanner = tournamentHeader?.querySelector(".header-image");
+  if (tournamentHeader && tournamentBanner) {
+    const headings = [];
+    let sibling = tournamentHeader.previousElementSibling;
+    while (sibling?.matches("h1.text-center, h2.text-center")) {
+      headings.unshift(sibling);
+      sibling = sibling.previousElementSibling;
+    }
+
+    if (headings.length) {
+      const title = document.createElement("div");
+      title.className = "fp-tournament-heading";
+      headings.forEach((heading) => title.append(heading));
+      tournamentBanner.append(title);
+    }
+  }
+
   const clubCrest = document.querySelector(
     'img[alt="Escudo del Club Tennis Cervelló"]',
   );

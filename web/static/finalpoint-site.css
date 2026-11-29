@@ -150,15 +150,15 @@ body {
 .fp-site-header .join-button {
   justify-self: end;
   display: inline-flex !important;
-  min-height: 54px !important;
+  min-height: 32px !important;
   align-items: center !important;
   justify-content: center !important;
-  padding: 0 28px !important;
+  padding: 0 12px !important;
   border: 1px solid #b6dc00 !important;
-  border-radius: 999px !important;
+  border-radius: 4px !important;
   background: var(--fp-site-lime) !important;
   color: var(--fp-site-navy) !important;
-  font-size: 18px !important;
+  font-size: 14px !important;
   font-weight: 800 !important;
   text-decoration: none !important;
   white-space: nowrap;
@@ -170,6 +170,41 @@ body {
 .fp-site-header .join-button:hover {
   transform: translateY(-2px);
   filter: brightness(0.97);
+}
+
+.fp-tournament-heading {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: clamp(24px, 7vw, 100px);
+  width: min(58%, 780px);
+  transform: translateY(-50%);
+  color: #fff;
+  text-align: left;
+  pointer-events: none;
+}
+
+.fp-tournament-heading h1,
+.fp-tournament-heading h2 {
+  text-align: left !important;
+  white-space: normal !important;
+}
+
+.fp-tournament-heading h1 {
+  margin: 0 0 8px !important;
+  color: var(--fp-site-lime) !important;
+  font-size: clamp(0.72rem, 1.25vw, 1rem) !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.18em;
+}
+
+.fp-tournament-heading h2 {
+  margin: 0 !important;
+  color: #fff !important;
+  font-size: clamp(1.45rem, 3.8vw, 3rem) !important;
+  font-weight: 800 !important;
+  line-height: 1.05 !important;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
 }
 
 #fp-clubs-layout .hero-banner.fp-brand-banner,
@@ -416,9 +451,9 @@ h2.text-center {
   .fp-site-header .join-button {
     grid-column: 2 !important;
     grid-row: 1 !important;
-    min-height: 43px !important;
-    padding: 0 18px !important;
-    font-size: 15px !important;
+    min-height: 32px !important;
+    padding: 0 12px !important;
+    font-size: 14px !important;
   }
 
   #fp-clubs-layout .hero-banner.fp-brand-banner,
@@ -519,6 +554,25 @@ h2.text-center {
   .header-image.fp-photo-banner::after {
     right: 90px;
     width: 110px;
+  }
+
+  .fp-tournament-heading {
+    left: 20px;
+    width: calc(100% - 145px);
+  }
+
+  .header-image.fp-photo-banner::after {
+    right: 24px;
+    width: 84px;
+  }
+
+  .fp-tournament-heading h1 {
+    margin-bottom: 6px !important;
+    font-size: 0.68rem !important;
+  }
+
+  .fp-tournament-heading h2 {
+    font-size: clamp(1.1rem, 5vw, 1.7rem) !important;
   }
 
   .fp-club-identity {
