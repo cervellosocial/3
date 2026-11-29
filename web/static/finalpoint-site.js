@@ -1,0 +1,54 @@
+(() => {
+  const scriptUrl = document.currentScript.src;
+  const siteRoot = new URL("../", scriptUrl);
+  const page = window.location.pathname.split("/").pop().toLowerCase();
+  const url = (path) => new URL(path, siteRoot).href;
+  const currentPage = page.startsWith("ranking")
+    ? "ranking"
+    : page.startsWith("galeria") || page.startsWith("fotos")
+      ? "galeria"
+      : page.startsWith("contact")
+        ? "contacto"
+        : page === "index.html"
+          ? "inicio"
+          : "";
+
+  const shell = document.createElement("div");
+  shell.className = "fp-site-header";
+  shell.innerHTML = `
+    <div class="ticker" aria-label="Avisos de Final Point">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <a href="${url("ronda1.html")}">5ª Lliga Social Mixta · Temporada 2026/27</a><i></i>
+          <a class="ticker-highlight" href="${url("contacto.html")}">Inscripciones e información</a><i></i>
+          <a href="${url("ranking.html")}">Ranking actualizado cada lunes</a><i></i>
+          <a href="${url("galeria.html")}">Revive los mejores momentos</a><i></i>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <a href="${url("ronda1.html")}" tabindex="-1">5ª Lliga Social Mixta · Temporada 2026/27</a><i></i>
+          <a class="ticker-highlight" href="${url("contacto.html")}" tabindex="-1">Inscripciones e información</a><i></i>
+          <a href="${url("ranking.html")}" tabindex="-1">Ranking actualizado cada lunes</a><i></i>
+          <a href="${url("galeria.html")}" tabindex="-1">Revive los mejores momentos</a><i></i>
+        </div>
+      </div>
+    </div>
+    <header class="main-navbar">
+      <a class="brand" href="${url("index.html#inicio")}" aria-label="Final Point, inicio">FINAL<span>POINT</span></a>
+      <nav class="main-menu" aria-label="Navegación principal">
+        <a href="${url("index.html#inicio")}" ${currentPage === "inicio" ? 'aria-current="page"' : ""}>Home</a>
+        <a href="${url("index.html#torneos")}">Torneos</a>
+        <a href="${url("ranking.html")}" ${currentPage === "ranking" ? 'aria-current="page"' : ""}>Ranking</a>
+        <a href="${url("galeria.html")}" ${currentPage === "galeria" ? 'aria-current="page"' : ""}>Galería</a>
+        <a href="${url("contacto.html")}" ${currentPage === "contacto" ? 'aria-current="page"' : ""}>Contacto</a>
+      </nav>
+      <a class="join-button" href="${url("contacto.html")}">Inscribirme</a>
+    </header>`;
+
+  document.querySelectorAll(".main-navbar").forEach((nav) => nav.remove());
+  const pageRoot = document.querySelector("#final-point-experiment, #fp-clubs-layout") || document.body;
+  pageRoot.prepend(shell);
+
+  document.querySelectorAll(".hero-banner img, .hero-banner .logo-box").forEach((image) => {
+    image.closest(".hero-banner")?.classList.add("fp-brand-banner");
+  });
+})();
