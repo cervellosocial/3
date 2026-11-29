@@ -15,4 +15,9 @@ Titulo del cabecero: Ese título se define en las plantillas, dentro de `web_tem
 - [playoffs.html.jinja](https://github.com/cervellosocial/3/blob/main/web_templates/playoffs.html.jinja): título de Playoffs.
 
 
-Después hay que regenerar las páginas para que el cambio aparezca en la web.
+Después hay que regenerar las páginas para que el cambio aparezca en la web. 
+
+En Home, añade el título en `web/index.html`, dentro de `<section class="hero">`, junto al logo. Su aspecto y posición se ajustan en `web/static/finalpoint-home.css`.
+
+
+En las demás páginas, el título se añade en el HTML correspondiente dentro de `web/`; si esa página se genera automáticamente, cámbialo en su plantilla de `web_templates/` y vuelve a generarla.
