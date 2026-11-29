@@ -54,4 +54,25 @@
   document.querySelectorAll(".header-image").forEach((banner) => {
     banner.classList.add("fp-photo-banner");
   });
+
+  const clubCrest = document.querySelector(
+    'img[alt="Escudo del Club Tennis Cervelló"]',
+  );
+  if (clubCrest) {
+    const identity = clubCrest.parentElement;
+    identity.classList.add("fp-club-identity");
+    clubCrest.classList.add("fp-club-crest");
+
+    const name = document.createElement("span");
+    name.className = "fp-club-name";
+    name.textContent = "Club Tennis Cervelló";
+
+    const photo = document.createElement("img");
+    photo.className = "fp-club-photo";
+    photo.src = url("hero2.png");
+    photo.alt = "";
+    photo.setAttribute("aria-hidden", "true");
+
+    identity.append(name, photo);
+  }
 })();

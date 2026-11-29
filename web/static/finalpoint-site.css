@@ -175,7 +175,7 @@ body {
 #fp-clubs-layout .hero-banner.fp-brand-banner,
 #final-point-experiment .hero-banner.fp-brand-banner {
   box-sizing: border-box !important;
-  height: 330px !important;
+  height: 250px !important;
   min-height: 0 !important;
   padding: 0 !important;
   border: 0 !important;
@@ -203,8 +203,8 @@ body {
   display: flex !important;
   width: 100vw !important;
   max-width: 100vw !important;
-  height: 330px !important;
-  min-height: 330px !important;
+  height: 250px !important;
+  min-height: 250px !important;
   align-items: center !important;
   justify-content: center !important;
   margin: 0 calc(50% - 50vw) !important;
@@ -216,6 +216,12 @@ body {
   overflow: hidden;
 }
 
+#fp-clubs-layout .header-image.fp-photo-banner img[src$="social25.jpg"],
+#final-point-experiment .header-image.fp-photo-banner img[src$="social25.jpg"],
+.header-image.fp-photo-banner img[src$="social25.jpg"] {
+  display: none !important;
+}
+
 #fp-clubs-layout .header-image.fp-photo-banner::before,
 #fp-clubs-layout .header-image.fp-photo-banner::after,
 #final-point-experiment .header-image.fp-photo-banner::before,
@@ -224,6 +230,95 @@ body {
 .header-image.fp-photo-banner::after {
   display: none !important;
   content: none !important;
+}
+
+.fp-club-identity {
+  box-sizing: border-box !important;
+  display: grid !important;
+  grid-template-columns: 58px minmax(0, 1fr) minmax(170px, 250px) !important;
+  align-items: center !important;
+  gap: 14px !important;
+  width: min(760px, calc(100% - 32px)) !important;
+  margin: 10px auto !important;
+  padding: 10px 14px !important;
+  border: 1px solid rgba(15, 36, 57, 0.08) !important;
+  border-radius: 12px !important;
+  background: #fff !important;
+  box-shadow: 0 6px 18px rgba(15, 36, 57, 0.07) !important;
+}
+
+.fp-club-identity .fp-club-crest {
+  display: block !important;
+  width: 58px !important;
+  height: 58px !important;
+  max-width: 58px !important;
+  max-height: 58px !important;
+  object-fit: contain !important;
+}
+
+.fp-club-identity .fp-club-name {
+  color: var(--fp-ink, #0f2439);
+  font-size: clamp(16px, 2vw, 22px);
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: left;
+}
+
+.fp-club-identity .fp-club-photo {
+  display: block !important;
+  width: 100% !important;
+  height: 62px !important;
+  max-width: none !important;
+  max-height: none !important;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.category-buttons {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  margin: 4px auto 14px !important;
+  padding: 8px 12px !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  clip-path: none !important;
+}
+
+.category-buttons .btn {
+  box-sizing: border-box !important;
+  width: auto !important;
+  height: 32px !important;
+  min-height: 32px !important;
+  flex: 0 0 auto !important;
+  padding: 5px 12px !important;
+  border-radius: 4px !important;
+  font-size: 0.82rem !important;
+  line-height: 1 !important;
+}
+
+.season-links {
+  gap: 7px !important;
+}
+
+.season-links a {
+  min-height: 32px !important;
+  padding: 0 11px !important;
+  border-radius: 4px !important;
+  font-size: 12px !important;
+}
+
+h1.text-center,
+h2.text-center {
+  margin: 8px auto 10px !important;
+  font-size: clamp(1.05rem, 2.4vw, 1.55rem) !important;
+  line-height: 1.15 !important;
+  white-space: nowrap !important;
 }
 
 #fp-clubs-layout .rankings-grid {
@@ -278,14 +373,32 @@ body {
 
   #fp-clubs-layout .hero-banner.fp-brand-banner,
   #final-point-experiment .hero-banner.fp-brand-banner {
-    height: 280px !important;
+    height: 210px !important;
   }
 
   #fp-clubs-layout .header-image.fp-photo-banner,
   #final-point-experiment .header-image.fp-photo-banner,
   .header-image.fp-photo-banner {
-    height: 280px !important;
-    min-height: 280px !important;
+    height: 210px !important;
+    min-height: 210px !important;
+  }
+
+  .fp-club-identity {
+    grid-template-columns: 50px minmax(0, 1fr) minmax(120px, 190px) !important;
+    gap: 10px !important;
+    width: calc(100% - 24px) !important;
+    padding: 9px 10px !important;
+  }
+
+  .fp-club-identity .fp-club-crest {
+    width: 50px !important;
+    height: 50px !important;
+    max-width: 50px !important;
+    max-height: 50px !important;
+  }
+
+  .fp-club-identity .fp-club-photo {
+    height: 54px !important;
   }
 }
 
@@ -330,14 +443,36 @@ body {
 
   #fp-clubs-layout .hero-banner.fp-brand-banner,
   #final-point-experiment .hero-banner.fp-brand-banner {
-    height: 235px !important;
+    height: 180px !important;
   }
 
   #fp-clubs-layout .header-image.fp-photo-banner,
   #final-point-experiment .header-image.fp-photo-banner,
   .header-image.fp-photo-banner {
-    height: 235px !important;
-    min-height: 235px !important;
+    height: 180px !important;
+    min-height: 180px !important;
+  }
+
+  .fp-club-identity {
+    grid-template-columns: 44px minmax(0, 1fr) 84px !important;
+    gap: 8px !important;
+    width: calc(100% - 20px) !important;
+    padding: 8px !important;
+  }
+
+  .fp-club-identity .fp-club-crest {
+    width: 44px !important;
+    height: 44px !important;
+    max-width: 44px !important;
+    max-height: 44px !important;
+  }
+
+  .fp-club-identity .fp-club-name {
+    font-size: 15px !important;
+  }
+
+  .fp-club-identity .fp-club-photo {
+    height: 48px !important;
   }
 }
 
