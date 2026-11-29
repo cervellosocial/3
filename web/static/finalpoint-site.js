@@ -48,7 +48,10 @@
   const pageRoot = document.querySelector("#final-point-experiment, #fp-clubs-layout") || document.body;
   pageRoot.prepend(shell);
 
-  document.querySelectorAll(".hero-banner img, .hero-banner .logo-box").forEach((image) => {
-    image.closest(".hero-banner")?.classList.add("fp-brand-banner");
+  document.querySelectorAll(".hero-banner").forEach((banner) => {
+    banner.classList.add("fp-brand-banner");
+  });
+  document.querySelectorAll(".header-image").forEach((banner) => {
+    banner.classList.add("fp-photo-banner");
   });
 })();

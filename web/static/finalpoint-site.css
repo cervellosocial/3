@@ -181,7 +181,7 @@ body {
   border: 0 !important;
   border-bottom: 0 !important;
   border-radius: 0 !important;
-  background: linear-gradient(112deg, #061d30, #092c45 55%, #061d30) !important;
+  background: #061d30 url("../hero2.png") center 18% / cover no-repeat !important;
   box-shadow: none !important;
 }
 
@@ -193,12 +193,37 @@ body {
 
 #fp-clubs-layout .hero-banner.fp-brand-banner img,
 #final-point-experiment .hero-banner.fp-brand-banner img {
-  width: auto !important;
-  height: auto !important;
-  max-width: min(430px, 78vw) !important;
-  max-height: 250px !important;
-  padding: 0 !important;
-  object-fit: contain !important;
+  display: none !important;
+}
+
+#fp-clubs-layout .header-image.fp-photo-banner,
+#final-point-experiment .header-image.fp-photo-banner,
+.header-image.fp-photo-banner {
+  box-sizing: border-box !important;
+  display: flex !important;
+  width: 100vw !important;
+  max-width: 100vw !important;
+  height: 330px !important;
+  min-height: 330px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 calc(50% - 50vw) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #061d30 url("../hero2.png") center 18% / cover no-repeat !important;
+  box-shadow: none !important;
+  clip-path: none !important;
+  overflow: hidden;
+}
+
+#fp-clubs-layout .header-image.fp-photo-banner::before,
+#fp-clubs-layout .header-image.fp-photo-banner::after,
+#final-point-experiment .header-image.fp-photo-banner::before,
+#final-point-experiment .header-image.fp-photo-banner::after,
+.header-image.fp-photo-banner::before,
+.header-image.fp-photo-banner::after {
+  display: none !important;
+  content: none !important;
 }
 
 #fp-clubs-layout .rankings-grid {
@@ -255,6 +280,13 @@ body {
   #final-point-experiment .hero-banner.fp-brand-banner {
     height: 280px !important;
   }
+
+  #fp-clubs-layout .header-image.fp-photo-banner,
+  #final-point-experiment .header-image.fp-photo-banner,
+  .header-image.fp-photo-banner {
+    height: 280px !important;
+    min-height: 280px !important;
+  }
 }
 
 @media (max-width: 560px) {
@@ -301,10 +333,11 @@ body {
     height: 235px !important;
   }
 
-  #fp-clubs-layout .hero-banner.fp-brand-banner img,
-  #final-point-experiment .hero-banner.fp-brand-banner img {
-    max-width: 82vw !important;
-    max-height: 175px !important;
+  #fp-clubs-layout .header-image.fp-photo-banner,
+  #final-point-experiment .header-image.fp-photo-banner,
+  .header-image.fp-photo-banner {
+    height: 235px !important;
+    min-height: 235px !important;
   }
 }
 
