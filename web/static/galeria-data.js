@@ -46,7 +46,7 @@ const ALBUMS = [
         { src: "7.jpeg", pie: "Marc, campeón del grupo 2" },
        { src: "8.jpeg", pie: "Guille, finalista del grupo 2" },
        { src: "6.jpeg", pie: "Dani, campeón del grupo 3" },
-       { src: "9.jpeg", pie: "Dani, papá de Pol, recogió el premio por su hijo, que fue finalista del grupo 4" }
+       { src: "9.jpeg", pie: "Dani, papá de Pol, recogió el premio por su hijo, que fue finalista del grupo 3" }
     ]
   },
 
