@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0e2234">
+    <title>Final Point - Galería</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        #final-point-experiment { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f8f9fa; min-height: 100vh; display: flex; flex-direction: column; }
+
+        /* --- BARRA DE NAVEGACIÓN --- */
+        .main-navbar { background-color: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 1000; padding: 15px 20px; }
+        .navbar-container { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .brand { color: #0f2439; font-size: 22px; font-weight: 800; text-decoration: none; text-transform: uppercase; letter-spacing: 1px; }
+        .brand span { color: #a4b300; }
+        .nav-menu { list-style: none; display: flex; margin: 0; padding: 0; gap: 20px; }
+        .nav-link { color: #475569; text-decoration: none; font-weight: 600; font-size: 14px; transition: color .2s ease; text-transform: capitalize; }
+        .nav-link:hover, .nav-link.on { color: #a4b300; }
+
+        /* --- HERO BANNER --- */
+        .hero-banner { background-color: #0e2234; height: 140px; display: flex; justify-content: center; align-items: center; text-align: center; padding: 0 20px; }
+        .logo-box { width: 100%; max-width: 650px; max-height: 110px; height: auto; object-fit: contain; display: block; margin: 0 auto; }
+
+        /* --- ÁLBUM --- */
+        .gallery-section { width: 100%; max-width: 1100px; margin: 34px auto 40px; padding: 0 20px; }
+        .back { display: inline-block; margin-bottom: 20px; color: #475569; font-size: 13px; font-weight: 700; text-decoration: none; }
+        .back:hover { color: #a4b300; }
+        .gallery-title { color: #0f2439; font-size: 24px; font-weight: 800; text-transform: uppercase; margin: 0 0 8px; border-left: 5px solid #a4b300; padding-left: 12px; }
+        .meta { color: #8a9500; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; margin: 0 0 6px 17px; }
+        .desc { color: #64748b; font-size: 14px; margin: 0 0 26px 17px; max-width: 700px; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+        .gallery-item { background-color: #ffffff; border-radius: 14px; overflow: hidden; box-shadow: 0 10px 25px rgba(15, 36, 57, 0.05); border: 1px solid rgba(15, 36, 57, 0.05); transition: all .3s cubic-bezier(0.25, 0.8, 0.25, 1); cursor: zoom-in; margin: 0; }
+        .gallery-item:hover, .gallery-item:focus-visible { transform: translateY(-6px); box-shadow: 0 15px 30px rgba(15, 36, 57, 0.12); border-color: #a4b300; outline: none; }
+        .gallery-item img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+        .gallery-item figcaption { padding: 12px 14px; color: #475569; font-size: 13px; line-height: 1.45; }
+        .empty, .notfound { padding: 40px 20px; text-align: center; color: #64748b; font-size: 15px; background: #fff; border: 1px dashed #cbd5e1; border-radius: 14px; }
+        .others { margin-top: 44px; padding-top: 22px; border-top: 1px solid #e2e8f0; }
+        .others h3 { margin: 0 0 12px; color: #0f2439; font-size: 14px; text-transform: uppercase; letter-spacing: .5px; }
+        .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+        .chips a { background: #fff; border: 1px solid #dbe2e8; border-radius: 20px; padding: 8px 15px; font-size: 13px; font-weight: 600; color: #0f2439; text-decoration: none; }
+        .chips a:hover { border-color: #a4b300; color: #6f7a00; }
+
+        /* --- VISOR --- */
+        #lb { position: fixed; inset: 0; z-index: 2000; background: rgba(6, 18, 30, .95); display: none; align-items: center; justify-content: center; padding: 16px; }
+        #lb.open { display: flex; }
+        #lb figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; max-height: 100%; }
+        #lb img { max-width: calc(100vw - 32px); max-height: calc(100vh - 100px); object-fit: contain; border-radius: 6px; }
+        #lb figcaption { color: #f1f5f9; font-size: 14px; text-align: center; max-width: 560px; min-height: 18px; }
+        #lb button { position: absolute; background: rgba(255,255,255,.14); color: #fff; border: 0; width: 46px; height: 46px; border-radius: 50%; font-size: 22px; cursor: pointer; }
+        #lb button:hover { background: #a4b300; color: #0e2234; }
+        #lb .x { top: 14px; right: 14px; } #lb .p { left: 12px; top: 50%; } #lb .n { right: 12px; top: 50%; }
+
+        /* --- PIE DE PÁGINA --- */
+        .main-footer { text-align: center; padding: 30px; margin-top: auto; background-color: #0e2234; color: #ffffff; font-size: 13px; }
+        .main-footer p { margin: 0; }
+
+        @media (max-width: 768px) {
+            .navbar-container { flex-direction: column; gap: 12px; }
+            .nav-menu { flex-wrap: wrap; justify-content: center; gap: 12px 15px; }
+            .gallery-section { margin-top: 24px; }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="final-point-experiment">
+
+        <nav class="main-navbar" aria-label="Navegación principal">
+            <div class="navbar-container">
+                <a href="./index.html" class="brand">Final<span>Point</span></a>
+                <ul class="nav-menu">
+                    <li><a href="./index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="./index.html#torneos" class="nav-link">Torneos</a></li>
+                    <li><a href="./ranking.html" class="nav-link">Ranking</a></li>
+                    <li><a href="./galeria.html" class="nav-link on" aria-current="page">Galería</a></li>
+                    <li><a href="./contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <section class="hero-banner">
+            <img src="./static/img/logo123.jpg" alt="Final Point Logo" class="logo-box">
+        </section>
+
+        <section class="gallery-section" id="main"></section>
+
+        <footer class="main-footer">
+            <p>&copy; 2026 Final Point. Todos los derechos reservados.</p>
+        </footer>
+
+    </div>
+
+    <div id="lb" role="dialog" aria-modal="true" aria-label="Visor de fotografías">
+        <button class="x" aria-label="Cerrar">✕</button>
+        <button class="p" aria-label="Foto anterior">‹</button>
+        <button class="n" aria-label="Foto siguiente">›</button>
+        <figure><img alt=""><figcaption></figcaption></figure>
+    </div>
+
+    <script src="./static/galeria-data.js"></script>
+    <script>
+        const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+        const id = new URLSearchParams(location.search).get('a');
+        const album = ALBUMS.find(a => a.id === id);
+        const main = document.getElementById('main');
+        let fotos = [], cur = 0;
+
+        if (!album) {
+            document.title = 'Galería | Final Point';
+            main.innerHTML = `<a class="back" href="./galeria.html">← Todas las galerías</a>
+                <div class="notfound">No hemos encontrado esta galería.<br><br><a href="./galeria.html">Ver todas las galerías</a></div>`;
+        } else {
+            document.title = album.titulo + ' | Final Point';
+            fotos = fotosDe(album);
+            const otras = ALBUMS.filter(a => a.id !== album.id);
+            main.innerHTML = `
+                <a class="back" href="./galeria.html">← Todas las galerías</a>
+                <h2 class="gallery-title">${esc(album.titulo)}</h2>
+                <p class="meta">${[album.fecha, fotos.length ? (fotos.length === 1 ? '1 foto' : fotos.length + ' fotos') : ''].filter(Boolean).map(esc).join(' · ')}</p>
+                ${album.descripcion ? `<p class="desc">${esc(album.descripcion)}</p>` : ''}
+                ${fotos.length ? `<div class="gallery-grid">${fotos.map((f, i) => `
+                    <figure class="gallery-item" data-i="${i}" tabindex="0" role="button" aria-label="${esc(f.pie || 'Ampliar foto ' + (i + 1))}">
+                        <img src="${esc(f.src)}" alt="${esc(f.pie || 'Foto de la galería')}" loading="lazy">
+                        ${f.pie ? `<figcaption>${esc(f.pie)}</figcaption>` : ''}
+                    </figure>`).join('')}</div>`
+                : `<div class="empty">Pronto añadiremos las fotos de esta galería.</div>`}
+                ${otras.length ? `<div class="others"><h3>Otras galerías</h3><div class="chips">${otras.map(a =>
+                    `<a href="${a.enlace ? esc(a.enlace) : 'album.html?a=' + encodeURIComponent(a.id)}"${a.enlace ? ' target="_blank" rel="noopener"' : ''}>${esc(a.titulo)}</a>`).join('')}</div></div>` : ''}`;
+        }
+
+        /* Visor de fotos */
+        const lb = document.getElementById('lb');
+        function show() { const f = fotos[cur]; lb.querySelector('img').src = f.src; lb.querySelector('img').alt = f.pie || ''; lb.querySelector('figcaption').textContent = f.pie; }
+        function open(i) { cur = i; show(); lb.classList.add('open'); }
+        function step(d) { cur = (cur + d + fotos.length) % fotos.length; show(); }
+        main.addEventListener('click', e => { const f = e.target.closest('.gallery-item'); if (f) open(+f.dataset.i); });
+        main.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('gallery-item')) { e.preventDefault(); open(+e.target.dataset.i); } });
+        lb.querySelector('.x').onclick = () => lb.classList.remove('open');
+        lb.querySelector('.p').onclick = () => step(-1);
+        lb.querySelector('.n').onclick = () => step(1);
+        lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
+        document.addEventListener('keydown', e => {
+            if (!lb.classList.contains('open')) return;
+            if (e.key === 'Escape') lb.classList.remove('open');
+            if (e.key === 'ArrowLeft') step(-1);
+            if (e.key === 'ArrowRight') step(1);
+        });
+    </script>
+</body>
+</html>

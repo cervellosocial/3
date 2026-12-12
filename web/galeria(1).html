@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0e2234">
+    <title>Final Point - Galería</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        #final-point-experiment { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f8f9fa; min-height: 100vh; display: flex; flex-direction: column; }
+
+        /* --- BARRA DE NAVEGACIÓN --- */
+        .main-navbar { background-color: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 1000; padding: 15px 20px; }
+        .navbar-container { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .brand { color: #0f2439; font-size: 22px; font-weight: 800; text-decoration: none; text-transform: uppercase; letter-spacing: 1px; }
+        .brand span { color: #a4b300; }
+        .nav-menu { list-style: none; display: flex; margin: 0; padding: 0; gap: 20px; }
+        .nav-link { color: #475569; text-decoration: none; font-weight: 600; font-size: 14px; transition: color .2s ease; text-transform: capitalize; }
+        .nav-link:hover, .nav-link.on { color: #a4b300; }
+
+        /* --- HERO BANNER --- */
+        .hero-banner { background-color: #0e2234; height: 140px; display: flex; justify-content: center; align-items: center; text-align: center; padding: 0 20px; }
+        .logo-box { width: 100%; max-width: 650px; max-height: 110px; height: auto; object-fit: contain; display: block; margin: 0 auto; }
+
+        /* --- GALERÍAS --- */
+        .gallery-section { width: 100%; max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+        .gallery-title { color: #0f2439; font-size: 24px; font-weight: 800; text-transform: uppercase; margin: 0 0 8px; border-left: 5px solid #a4b300; padding-left: 12px; }
+        .gallery-intro { color: #64748b; font-size: 14px; margin: 0 0 25px 17px; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 25px; }
+        .gallery-item { background-color: #ffffff; border-radius: 14px; overflow: hidden; box-shadow: 0 10px 25px rgba(15, 36, 57, 0.05); border: 1px solid rgba(15, 36, 57, 0.05); transition: all .3s cubic-bezier(0.25, 0.8, 0.25, 1); display: block; text-decoration: none; color: inherit; }
+        .gallery-item:hover, .gallery-item:focus-visible { transform: translateY(-7px); box-shadow: 0 15px 30px rgba(15, 36, 57, 0.12); border-color: #a4b300; outline: none; }
+        .gallery-item img, .cover-empty { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+        .cover-empty { display: flex; align-items: center; justify-content: center; font-size: 44px; background: linear-gradient(135deg, #0e2234, #17405f); }
+        .gallery-info { padding: 20px; }
+        .gallery-info h4 { margin: 0 0 4px; color: #0f2439; font-size: 17px; font-weight: 700; }
+        .gallery-info .date { display: block; color: #8a9500; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 8px; }
+        .gallery-info p { margin: 0 0 14px; color: #64748b; font-size: 13px; line-height: 1.5; }
+        .count { display: inline-block; background: #0e2234; color: #fff; font-size: 12px; font-weight: 700; padding: 7px 13px; border-radius: 20px; }
+        .count.soon { background: #e8ecef; color: #64748b; }
+
+        /* --- PIE DE PÁGINA --- */
+        .main-footer { text-align: center; padding: 30px; margin-top: auto; background-color: #0e2234; color: #ffffff; font-size: 13px; }
+        .main-footer p { margin: 0; }
+        .gallery-section + .main-footer { margin-top: 60px; }
+
+        @media (max-width: 768px) {
+            .navbar-container { flex-direction: column; gap: 12px; }
+            .nav-menu { flex-wrap: wrap; justify-content: center; gap: 12px 15px; }
+            .gallery-section { margin: 25px auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="final-point-experiment">
+
+        <nav class="main-navbar" aria-label="Navegación principal">
+            <div class="navbar-container">
+                <a href="./index.html" class="brand">Final<span>Point</span></a>
+                <ul class="nav-menu">
+                    <li><a href="./index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="./index.html#torneos" class="nav-link">Torneos</a></li>
+                    <li><a href="./ranking.html" class="nav-link">Ranking</a></li>
+                    <li><a href="./galeria.html" class="nav-link on" aria-current="page">Galería</a></li>
+                    <li><a href="./contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <section class="hero-banner">
+            <img src="./static/img/logo123.jpg" alt="Final Point Logo" class="logo-box">
+        </section>
+
+        <section class="gallery-section">
+            <h2 class="gallery-title">Galería de imágenes</h2>
+            <p class="gallery-intro">Elige una galería para ver sus fotos.</p>
+            <div class="gallery-grid" id="albums"></div>
+        </section>
+
+        <footer class="main-footer">
+            <p>&copy; 2026 Final Point. Todos los derechos reservados.</p>
+        </footer>
+
+    </div>
+
+    <script src="./static/galeria-data.js"></script>
+    <script>
+        const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+        document.getElementById('albums').innerHTML = ALBUMS.map(a => {
+            const n = fotosDe(a).length;
+            const ext = !!a.enlace;
+            const cover = portadaDe(a);
+            const href = ext ? a.enlace : 'album.html?a=' + encodeURIComponent(a.id);
+            const label = ext ? 'Ver fotos ↗' : n ? (n === 1 ? '1 foto →' : n + ' fotos →') : 'Próximamente';
+            return `
+            <a class="gallery-item" href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ''}>
+                ${cover ? `<img src="${esc(cover)}" alt="" loading="lazy">` : `<div class="cover-empty" aria-hidden="true">🎾</div>`}
+                <div class="gallery-info">
+                    <h4>${esc(a.titulo)}</h4>
+                    ${a.fecha ? `<span class="date">${esc(a.fecha)}</span>` : ''}
+                    ${a.descripcion ? `<p>${esc(a.descripcion)}</p>` : ''}
+                    <span class="count${!ext && !n ? ' soon' : ''}">${label}</span>
+                </div>
+            </a>`;
+        }).join('');
+    </script>
+</body>
+</html>
