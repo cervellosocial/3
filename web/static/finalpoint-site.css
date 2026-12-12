@@ -694,3 +694,39 @@ h2.text-center {
 .matches table tbody tr:hover td:not(.diagonal) {
   background-color: #d3d3d3 !important;
 }
+/* =========================================
+   NUEVA ESTÉTICA - TABLAS DE ENFRENTAMIENTOS
+   ========================================= */
+
+/* CABECERA SUPERIOR */
+table.matches thead th {
+    background: #DCE9DF !important;
+    color: #174C43 !important;
+    border: 1px solid #C5D2C8 !important;
+    font-weight: 700;
+}
+
+/* COLUMNA IZQUIERDA - NOMBRES */
+table.matches tbody th.row_heading {
+    background: #EAEDE5 !important;
+    color: #174C43 !important;
+    border: 1px solid #C5D2C8 !important;
+    font-weight: 700;
+}
+
+/* CELDAS DE RESULTADOS */
+table.matches tbody td {
+    border: 1px solid #C5D2C8 !important;
+    color: #263D36;
+}
+
+/* DIAGONAL */
+table.matches tbody td.diagonal {
+    background: #F9BD50 !important;
+    color: #174C43 !important;
+}
+
+/* ESQUINA SUPERIOR IZQUIERDA */
+table.matches thead th.blank {
+    background: #DCE9DF !important;
+}
