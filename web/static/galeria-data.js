@@ -38,7 +38,15 @@ const ALBUMS = [
     carpeta: "static/img/galeria/tiebreak-2026",
     fotos: [
       // "foto1.jpg",
-      // { src: "foto2.jpg", pie: "Entrega de premios" },
+       { src: "1.jpeg", pie: "Entrega de premios" },
+       { src: "2.jpeg", pie: "Entrega de premios" },
+       { src: "3.jpeg", pie: "Entrega de premios" },
+       { src: "4.jpeg", pie: "Entrega de premios" },
+       { src: "5.jpeg", pie: "Entrega de premios" },
+       { src: "6.jpeg", pie: "Entrega de premios" },
+       { src: "7.jpeg", pie: "Entrega de premios" },
+       { src: "8.jpeg", pie: "Entrega de premios" },
+       { src: "9.jpeg", pie: "Entrega de premios" }
     ]
   },
 
