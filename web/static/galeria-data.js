@@ -39,14 +39,14 @@ const ALBUMS = [
     fotos: [
       // "foto1.jpg",
        //{ src: "1.jpeg", pie: "Entrega de premios" },
-       { src: "2.jpg", pie: "Entrega de premios" },
-       { src: "3.jpeg", pie: "Entrega de premios" },
-       { src: "4.jpeg", pie: "Entrega de premios" },
-       { src: "5.jpeg", pie: "Entrega de premios" },
-       { src: "6.jpeg", pie: "Entrega de premios" },
-       { src: "7.jpeg", pie: "Entrega de premios" },
-       { src: "8.jpeg", pie: "Entrega de premios" },
-       { src: "9.jpeg", pie: "Entrega de premios" }
+       { src: "2.jpg", pie: "Campeones y finalistas" },
+       { src: "3.jpeg", pie: "Esther, campeona del grupo 1" },
+      //  { src: "4.jpeg", pie: "Entrega de premios" },
+       { src: "5.jpeg", pie: "Joan, finalista del grupo 1" },
+        { src: "7.jpeg", pie: "Marc, campeón del grupo 2" },
+       { src: "8.jpeg", pie: "Guille, finalista del grupo 2" },
+       { src: "6.jpeg", pie: "Dani, campeón del grupo 3" },
+       { src: "9.jpeg", pie: "Dani, papá de Pol, recogió el premio por su hijo, que fue finalista del grupo 4" }
     ]
   },
 
@@ -58,6 +58,8 @@ const ALBUMS = [
     carpeta: "static/img/galeria/social-2026-27",
     fotos: [
       // "foto1.jpg",
+        { src: "1.jpeg", pie: "Armand y Fran, en un disputado partido del grupo 6" }
+       //{ src: "8.jpeg", pie: "Guille, finalista del grupo 2" },
     ]
   },
 
