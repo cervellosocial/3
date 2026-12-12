@@ -706,6 +706,11 @@ table.matches thead th {
     font-weight: 700;
 }
 
+/* BORDES Y SEPARACIÓN DE TODAS LAS CELDAS */
+table.matches th,
+table.matches td {
+    border: 1px solid #205B49 !important;
+
 /* CABECERA SUPERIOR */
 table.matches thead th {
     background: #205B49 !important;
@@ -716,7 +721,7 @@ table.matches thead th {
 
 /* COLUMNA IZQUIERDA */
 table.matches tbody th.row_heading {
-    background: #39765B !important;
+    background: #dfe6cf !important;
     color: #FFF3D6 !important;
     border: 1px solid #285D47 !important;
     font-weight: 700;
