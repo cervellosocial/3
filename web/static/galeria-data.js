@@ -71,7 +71,7 @@ const ALBUMS = [
     descripcion: "Partidos disputados",
     carpeta: "static/img/galeria/equipos",
     fotos: [
- { src: "1.jpeg", pie: "Los 4 equipos que formaron el torneo" },
+ { src: "1.jpg", pie: "Los 4 equipos que formaron el torneo" },
 { src: "1 (2).jpeg", pie: "Un nuevo enfrentamiento entre dos equipos con ganas de sumar puntos" },
 //{ src: "1 (3).jpeg", pie: "Intensidad y concentración en otro encuentro de la competición" },
 //{ src: "1 (4).jpeg", pie: "Los jugadores defienden los intereses de sus respectivos equipos" },
