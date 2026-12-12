@@ -695,38 +695,31 @@ h2.text-center {
   background-color: #d3d3d3 !important;
 }
 /* =========================================
-   NUEVA ESTÉTICA - TABLAS DE ENFRENTAMIENTOS
+   ESTÉTICA - TABLAS DE ENFRENTAMIENTOS
    ========================================= */
 
-/* CABECERA SUPERIOR */
-table.matches thead th {
-    background: #DCE9DF !important;
-    color: #174C43 !important;
-    border: 1px solid #C5D2C8 !important;
-    font-weight: 700;
+/* BORDES Y SEPARACIÓN DE TODAS LAS CELDAS */
+table.matches th,
+table.matches td {
+    border: 1px solid #205B49 !important;
 }
-
-
 
 /* CABECERA SUPERIOR */
 table.matches thead th {
     background: #205B49 !important;
     color: #FFF3D6 !important;
-    border: 1px solid #174637 !important;
     font-weight: 700;
 }
 
 /* COLUMNA IZQUIERDA */
 table.matches tbody th.row_heading {
     background: #dfe6cf !important;
-    color: #FFF3D6 !important;
-    border: 1px solid #285D47 !important;
+    color: #174C43 !important;
     font-weight: 700;
 }
 
 /* CELDAS DE RESULTADOS */
 table.matches tbody td {
-    border: 1px solid #C5D2C8 !important;
     color: #263D36;
 }
 
@@ -735,10 +728,9 @@ table.matches tbody td.diagonal {
     background: #F9BD50 !important;
     color: #174C43 !important;
 }
-    color: #174C43 !important;
-}
 
 /* ESQUINA SUPERIOR IZQUIERDA */
 table.matches thead th.blank {
     background: #DCE9DF !important;
+    color: #174C43 !important;
 }
