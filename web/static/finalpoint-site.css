@@ -707,15 +707,15 @@ table.matches td {
 /* CABECERA SUPERIOR */
 table.matches thead th {
     background: #205B49 !important;
-    color: #FFF3D6 !important;
-    font-weight: 700;
+    color: #FFFFFF !important;
+    font-weight: 900 !important;
 }
 
 /* COLUMNA IZQUIERDA */
 table.matches tbody th.row_heading {
     background: #dfe6cf !important;
     color: #174C43 !important;
-    font-weight: 700;
+    font-weight: 900 !important;
 }
 
 /* CELDAS DE RESULTADOS */
@@ -727,10 +727,12 @@ table.matches tbody td {
 table.matches tbody td.diagonal {
     background: #F9BD50 !important;
     color: #174C43 !important;
+    font-weight: 900 !important;
 }
 
 /* ESQUINA SUPERIOR IZQUIERDA */
 table.matches thead th.blank {
-    background: #DCE9DF !important;
-    color: #174C43 !important;
+    background: #205B49 !important;
+    color: #FFFFFF !important;
+    font-weight: 900 !important;
 }
