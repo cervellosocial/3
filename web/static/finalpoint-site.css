@@ -706,11 +706,19 @@ table.matches thead th {
     font-weight: 700;
 }
 
-/* COLUMNA IZQUIERDA - NOMBRES */
+/* CABECERA SUPERIOR */
+table.matches thead th {
+    background: #205B49 !important;
+    color: #FFF3D6 !important;
+    border: 1px solid #174637 !important;
+    font-weight: 700;
+}
+
+/* COLUMNA IZQUIERDA */
 table.matches tbody th.row_heading {
-    background: #EAEDE5 !important;
-    color: #174C43 !important;
-    border: 1px solid #C5D2C8 !important;
+    background: #39765B !important;
+    color: #FFF3D6 !important;
+    border: 1px solid #285D47 !important;
     font-weight: 700;
 }
 
@@ -723,6 +731,8 @@ table.matches tbody td {
 /* DIAGONAL */
 table.matches tbody td.diagonal {
     background: #F9BD50 !important;
+    color: #174C43 !important;
+}
     color: #174C43 !important;
 }
 
