@@ -196,3 +196,35 @@ table.matches tbody td.diagonal {
 .back-to-top.hidden {
   display: none;
 }
+/* NUEVO DISEÑO DE TABLAS DE ENFRENTAMIENTOS */
+
+/* Cabecera superior */
+table.matches thead th {
+    background-color: #DCE9DF;
+    color: #174C43;
+    border: 1px solid #C5D2C8;
+}
+
+/* Primera columna */
+table.matches tbody td:first-child {
+    background-color: #EAEDE5;
+    color: #174C43;
+    font-weight: bold;
+}
+
+/* Celdas de resultados */
+table.matches tbody td {
+    border: 1px solid #C5D2C8;
+    color: #263D36;
+}
+
+/* Filas alternas */
+table.matches tbody tr:nth-child(even) td:not(.diagonal) {
+    background-color: #F0F3ED;
+}
+
+/* Diagonal */
+table.matches tbody td.diagonal {
+    background-color: #F9BD50;
+    color: #174C43;
+}
