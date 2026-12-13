@@ -68,7 +68,7 @@ const ALBUMS = [
     id: "sTorneo Nocturno de 12 Horas",
     titulo: "Torneo Nocturno de 12 Horas",
     fecha: "Temporada 2025/26",
-    descripcion: "Partidos disputados",
+    descripcion: "Haz click para ver la foto completa",
     carpeta: "static/img/galeria/equipos",
     fotos: [
  { src: "1.jpg", pie: "Los 4 equipos que formaron el torneo" },
