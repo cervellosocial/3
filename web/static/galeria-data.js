@@ -74,19 +74,20 @@ const ALBUMS = [
  { src: "1.jpg", pie: "Los 4 equipos que formaron el torneo" },
        { src: "1 (14).jpeg", pie: "Equipo Rojo, ganador del torneo. ¡Enhorabuena!" },
          { src: "1 (12).jpeg", pie: "El equipo Verde, que consiguió un merecido segundo puesto" },
-          { src: "1 (65).jpeg", pie: "El equipo Rojo" },
+          { src: "1 (65).jpeg", pie: "El equipo Azul" },
+            { src: "1 (64).jpeg", pie: "El equipo Amarillo, que obtuvo unos resultados excelentes" },
+    
+{ src: "1 (68).jpeg", pie: "" },
+          { src: "1.png", pie: "" },
+{ src: "col1.png", pie: "" },
+       
 
     
      
 //{ src: "1 (13).jpeg", pie: "Dos equipos frente a frente en busca de la victoria" },
 
 { src: "1 (2).jpeg", pie: "Esther durante uno de los enfrentamientos" },
-       { src: "1 (64).jpeg", pie: "El equipo Amarillo, que obtuvo unos resultados excelentes" },
-    
-{ src: "1 (68).jpeg", pie: "" },
-          { src: "1.png", pie: "" },
-{ src: "col1.png", pie: "" },
-       
+  
 //{ src: "1 (3).jpeg", pie: "Intensidad y concentración en otro encuentro de la competición" },
 //{ src: "1 (4).jpeg", pie: "Los jugadores defienden los intereses de sus respectivos equipos" },
 { src: "1 (5).jpeg", pie: "Dani y Manel, del equipo rojo" },
