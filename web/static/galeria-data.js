@@ -72,7 +72,17 @@ const ALBUMS = [
     carpeta: "static/img/galeria/equipos",
     fotos: [
  { src: "1.jpg", pie: "Los 4 equipos que formaron el torneo" },
+       { src: "1.png", pie: "" },
+{ src: "col1.png", pie: "" },
+       { src: "1 (12).jpeg", pie: "El equipo Verde, que consiguió un merecido segundo puesto" },
+//{ src: "1 (13).jpeg", pie: "Dos equipos frente a frente en busca de la victoria" },
+{ src: "1 (14).jpeg", pie: "Equipo Rojo, ganadores del torneo. ¡Enhorabuena!" },
 { src: "1 (2).jpeg", pie: "Esther durante uno de los enfrentamientos" },
+       { src: "1 (64).jpeg", pie: "El equipo Amarillo, que obtuvo unos resultados excelentes" },
+       { src: "1 (65).jpeg", pie: "El equipo Rojo" },
+
+{ src: "1 (68).jpeg", pie: "" },
+       
 //{ src: "1 (3).jpeg", pie: "Intensidad y concentración en otro encuentro de la competición" },
 //{ src: "1 (4).jpeg", pie: "Los jugadores defienden los intereses de sus respectivos equipos" },
 { src: "1 (5).jpeg", pie: "Dani y Manel, del equipo rojo" },
@@ -82,9 +92,7 @@ const ALBUMS = [
 //{ src: "1 (9).jpeg", pie: "Los equipos siguen sumando encuentros y experiencias" },
 //{ src: "1 (10).jpeg", pie: "Competitividad y compañerismo en una nueva jornada de liga" },
 //{ src: "1 (11).jpeg", pie: "Un enfrentamiento que mantiene la emoción hasta el último punto" },
-{ src: "1 (12).jpeg", pie: "El equipo Verde, que consiguió un merecido segundo puesto" },
-//{ src: "1 (13).jpeg", pie: "Dos equipos frente a frente en busca de la victoria" },
-{ src: "1 (14).jpeg", pie: "Equipo Rojo, ganadores del torneo. ¡Enhorabuena!" },
+
 //{ src: "1 (15).jpeg", pie: "Un nuevo capítulo de la liga social por equipos" },
 { src: "1 (16).jpeg", pie: "Buen tenis y grandes momentos entre compañeros" },
 //{ src: "1 (17).jpeg", pie: "Los participantes siguen demostrando su compromiso con la liga" },
@@ -92,12 +100,12 @@ const ALBUMS = [
 //{ src: "1 (19).jpeg", pie: "Rivalidad deportiva y buen ambiente en las pistas" },
 { src: "1 (20).jpeg", pie: "Cada equipo aporta su esfuerzo en esta competición" },
 { src: "1 (21).jpeg", pie: "Grandes intercambios en una jornada de tenis por equipos" },
-{ src: "1 (22).jpeg", pie: "La liga social reúne a jugadores de diferentes niveles" },
+{ src: "1 (22).jpeg", pie: "" },
 //{ src: "1 (23).jpeg", pie: "Un partido marcado por la intensidad y la deportividad" },
 { src: "1 (24).jpeg", pie: "Los enfrentamientos siguen animando la competición" },
 { src: "1 (25).jpeg", pie: "El trabajo en equipo también se demuestra dentro de la pista" },
 { src: "1 (26).jpeg", pie: "Una nueva jornada de tenis y compañerismo" },
-{ src: "1 (27).jpeg", pie: "Los jugadores buscan cada oportunidad para llevarse el partido" },
+//{ src: "1 (27).jpeg", pie: "Los jugadores buscan cada oportunidad para llevarse el partido" },
 { src: "1 (28).jpeg", pie: "" },
 { src: "1 (29).jpeg", pie: "" },
 { src: "1 (30).jpeg", pie: "" },
@@ -131,15 +139,12 @@ const ALBUMS = [
 
 { src: "1 (62).jpeg", pie: "" },
 
-{ src: "1 (64).jpeg", pie: "" },
-{ src: "1 (65).jpeg", pie: "" },
 
-{ src: "1 (68).jpeg", pie: "" },
+
 { src: "1 (69).jpeg", pie: "" },
 { src: "1 (70).jpeg", pie: "" },
 { src: "1 (71).jpeg", pie: "" },
-{ src: "1.png", pie: "" },
-{ src: "col1.png", pie: "" },
+
 { src: "col2.png", pie: "" },
 { src: "pizza.png", pie: "Todos los equipos pudieron disfrutar de la comida" }
 
