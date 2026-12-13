@@ -2,6 +2,8 @@
 
 ## Publicación en GitHub Pages
 
+web : https://cervellosocial.github.io/3/
+
 La página de inicio está en **`web/index.html`**. El flujo de GitHub Actions de este repositorio publica el contenido de la carpeta `web/`; por eso no hay que mover `index.html` a la raíz ni cambiar la ruta de publicación.
 
 ### Cómo instalar esta versión
