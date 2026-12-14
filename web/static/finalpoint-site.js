@@ -21,13 +21,13 @@
         <div class="ticker-group">
           <a href="${url("ronda1.html")}">5ª Lliga Social Mixta · Temporada 2026/27</a><i></i>
           <a class="ticker-highlight" href="${url("contacto.html")}">Inscripciones e información</a><i></i>
-          <a href="${url("ranking.html")}">Ranking actualizado cada lunes</a><i></i>
+          <a href="${url("ranking.html")}">Ranking actualizado cada 2 meses</a><i></i>
           <a href="${url("galeria.html")}">Revive los mejores momentos</a><i></i>
         </div>
         <div class="ticker-group" aria-hidden="true">
           <a href="${url("ronda1.html")}" tabindex="-1">5ª Lliga Social Mixta · Temporada 2026/27</a><i></i>
           <a class="ticker-highlight" href="${url("contacto.html")}" tabindex="-1">Inscripciones e información</a><i></i>
-          <a href="${url("ranking.html")}" tabindex="-1">Ranking actualizado cada lunes</a><i></i>
+          <a href="${url("ranking.html")}" tabindex="-1">Ranking actualizado cada 2 meses</a><i></i>
           <a href="${url("galeria.html")}" tabindex="-1">Revive los mejores momentos</a><i></i>
         </div>
       </div>
